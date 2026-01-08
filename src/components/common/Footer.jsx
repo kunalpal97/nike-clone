@@ -20,7 +20,7 @@ function Footer() {
           {/* LINKS */}
           <div>
             <h4 className="font-semibold mb-4">Company</h4>
-            <ul className="space-y-3 text-sm text-gray-400">
+            <ul className="space-y-3 text-sm text-gray-300">
               <li className="hover:text-white transition cursor-pointer">About Nike</li>
               <li className="hover:text-white transition cursor-pointer">Careers</li>
               <li className="hover:text-white transition cursor-pointer">News</li>
@@ -50,14 +50,14 @@ function Footer() {
                     w-10 h-10
                     flex items-center justify-center
                     rounded-full
-                    border border-white/20
+                    border border-white/40
                     text-gray-300
                     transition-all duration-300
                     hover:bg-white hover:text-black
                     cursor-pointer
                   "
                 >
-                  <Icon size={18} />
+                  <Icon size={20} />
                 </div>
               ))}
             </div>

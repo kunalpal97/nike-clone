@@ -29,7 +29,7 @@ const features = [
 
 function WhyNike() {
   return (
-    <section className="bg-black text-white py-24">
+    <section className="bg-white text-black py-24">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* HEADING */}
@@ -37,7 +37,7 @@ function WhyNike() {
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight">
             Why Choose Nike
           </h2>
-          <p className="text-gray-400 mt-3 max-w-xl mx-auto">
+          <p className="text-black mt-3 max-w-xl mx-auto">
             Built for athletes, designed for everyday comfort and performance.
           </p>
         </div>
@@ -51,14 +51,14 @@ function WhyNike() {
                 key={item.id}
                 className="
                   group
-                  bg-white/5
-                  border border-white/10
+                  bg-black/5
+                  border border-black/20
                   rounded-2xl
                   p-8
                   text-center
                   transition-all duration-300
                   hover:-translate-y-2
-                  hover:bg-white/10
+                  hover:bg-white/20
                 "
               >
                 {/* ICON */}
@@ -67,7 +67,7 @@ function WhyNike() {
                     w-14 h-14 mx-auto
                     flex items-center justify-center
                     rounded-full
-                    bg-white text-black
+                    bg-black text-white
                     transition-all duration-300
                     group-hover:scale-110
                   "
@@ -80,7 +80,7 @@ function WhyNike() {
                   {item.title}
                 </h3>
 
-                <p className="mt-3 text-sm text-gray-400 leading-relaxed">
+                <p className="mt-3 text-sm text-black leading-relaxed">
                   {item.desc}
                 </p>
               </div>
